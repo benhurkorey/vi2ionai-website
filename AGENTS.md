@@ -41,6 +41,6 @@ Before changing code, identify the actual deployed production commit/version and
 - Handoff between agents is part of the autonomous workflow; return to the owner at step 10, or earlier only for a genuine blocker or required approval.
 
 ## Project knowledge
-- Before similar work, check `docs/KNOWLEDGE.md`, then the code and `git log`. Reuse verified solutions instead of rebuilding.
+- Before similar work, search `docs/KNOWLEDGE.md` and `docs/knowledge/` by keyword (read only matching sections, never the whole library), then the code and `git log`. Reuse verified solutions instead of rebuilding.
 - After tests pass, add a concise entry there with its status (attempted, local-verified or prod-verified). Never save secrets, tokens or customer data.
 - Do not create other memory systems or background services.
