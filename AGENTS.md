@@ -39,3 +39,8 @@ Before changing code, identify the actual deployed production commit/version and
 - **ChatGPT:** coordinate handoffs, track verified states and review outcomes; do not represent a PR, commit or CI pass as a deployment.
 - Before Claude deploys, confirm the actual live version, preserve all newer production functionality, validate compatibility and respect required release approvals and deployment gates. Never bypass access restrictions or claim deployment without live verification.
 - Handoff between agents is part of the autonomous workflow; return to the owner at step 10, or earlier only for a genuine blocker or required approval.
+
+## Project knowledge
+- Before similar work, search `docs/KNOWLEDGE.md` and `docs/knowledge/` by keyword (read only matching sections, never the whole library), then the code and `git log`. Reuse verified solutions instead of rebuilding.
+- After tests pass, add a concise entry there with its status (attempted, local-verified or prod-verified). Never save secrets, tokens or customer data.
+- Do not create other memory systems or background services.
